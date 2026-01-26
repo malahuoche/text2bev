@@ -8,6 +8,7 @@ loading:
     num_workers: ${.batch_size}
 # make sure train and val locations are at least 5m apart
 data_dir: /data/huikong/dongcan/dataset/kitti
+caption_json_path: "/home/yc57480/OpenEMMA-main/merged.json"
 selection_subset_val: furthest
 max_num_val: 500
 drop_train_too_close_to_val: 5.0

@@ -3,7 +3,7 @@
 
 from copy import deepcopy
 from pathlib import Path
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 import torch
 import torchvision
 import numpy as np
@@ -67,6 +67,8 @@ class MapLocDataset(torchdata.Dataset):
         "pad_to_square": False,  # legacy
         "pad_to_multiple": 32,
         "rectify_pitch": True,
+        # captions
+        "caption_json_path": "/home/yc57480/OpenEMMA-main/merged.json",
         "augmentation": {
             "rot90": False,
             "flip": False,
@@ -183,7 +185,10 @@ class MapLocDataset(torchdata.Dataset):
         #     caption = SceneDescription(camera_image_path, self.processor, self.model, self.tokenizer)
         #从json里直接读
         
-        caption = get_description(json_file_path="/home/yc57480/OpenEMMA-main/merged.json", image_path=camera_image_path)
+        caption_path = self.cfg.get("caption_json_path", None)
+        caption = ""
+        if caption_path:
+            caption = get_description(json_file_path=caption_path, image_path=camera_image_path)
 
         
         # inputs = self.processor(camera_image, return_tensors="pt")
@@ -193,7 +198,7 @@ class MapLocDataset(torchdata.Dataset):
         # print(image_path)
         # print(caption)
 
-        #
+        
         # camera_image_path = image_path.replace("/radar/cart", "/camera_new_r")
         # #oxford
         # # camera_image_path = image_path.replace("/cart", "/image_new_r2")  

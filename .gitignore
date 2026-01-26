@@ -1,0 +1,11 @@
+__pycache__
+/bev/
+/logs/
+logs/
+/maploc/Salesforce
+/experiments/
+/blip2-opt-2.7b/
+/maploc/bert-base-uncased/
+/datasets/OSM/
+/home/yc57480/depth/maploc/bert-base-uncased/
+/home/yc57480/depth/maploc/Salesforce/

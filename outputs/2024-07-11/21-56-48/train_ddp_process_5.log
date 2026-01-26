@@ -1,0 +1,4 @@
+[2024-07-11 21:56:57,903][torch.distributed.nn.jit.instantiator][INFO] - Created a temporary directory at /tmp/tmpz6dkus8l
+[2024-07-11 21:56:57,904][torch.distributed.nn.jit.instantiator][INFO] - Writing /tmp/tmpz6dkus8l/_remote_module_non_scriptable.py
+[2024-07-11 21:57:08,449][torch.distributed.distributed_c10d][INFO] - Added key: store_based_barrier_key:1 to store for rank: 5
+[2024-07-11 21:57:08,868][torch.distributed.distributed_c10d][INFO] - Rank 5: Completed store-based barrier for key:store_based_barrier_key:1 with 8 nodes.

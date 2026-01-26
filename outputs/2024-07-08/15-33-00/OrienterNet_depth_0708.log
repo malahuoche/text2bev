@@ -1,0 +1,6 @@
+[2024-07-08 15:33:00,484][torch.distributed.nn.jit.instantiator][INFO] - Created a temporary directory at /tmp/tmp_kwna4fy
+[2024-07-08 15:33:00,485][torch.distributed.nn.jit.instantiator][INFO] - Writing /tmp/tmp_kwna4fy/_remote_module_non_scriptable.py
+[2024-07-08 15:33:33,067][torch.distributed.distributed_c10d][INFO] - Added key: store_based_barrier_key:1 to store for rank: 0
+[2024-07-08 15:33:33,067][torch.distributed.distributed_c10d][INFO] - Rank 0: Completed store-based barrier for key:store_based_barrier_key:1 with 8 nodes.
+[2024-07-08 15:33:35,273][torch.distributed.distributed_c10d][INFO] - Added key: store_based_barrier_key:2 to store for rank: 0
+[2024-07-08 15:33:35,335][torch.distributed.distributed_c10d][INFO] - Rank 0: Completed store-based barrier for key:store_based_barrier_key:2 with 8 nodes.

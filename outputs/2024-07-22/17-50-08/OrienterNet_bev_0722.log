@@ -1,0 +1,2 @@
+[2024-07-22 17:50:09,047][torch.distributed.nn.jit.instantiator][INFO] - Created a temporary directory at /tmp/tmp3wuxjpkd
+[2024-07-22 17:50:09,048][torch.distributed.nn.jit.instantiator][INFO] - Writing /tmp/tmp3wuxjpkd/_remote_module_non_scriptable.py

@@ -1,0 +1,14 @@
+[2024-07-07 21:11:56,384][torch.distributed.nn.jit.instantiator][INFO] - Created a temporary directory at /tmp/tmpmat5uf5l
+[2024-07-07 21:11:56,385][torch.distributed.nn.jit.instantiator][INFO] - Writing /tmp/tmpmat5uf5l/_remote_module_non_scriptable.py
+[2024-07-07 21:12:28,469][torch.distributed.distributed_c10d][INFO] - Added key: store_based_barrier_key:1 to store for rank: 0
+[2024-07-07 21:12:28,470][torch.distributed.distributed_c10d][INFO] - Rank 0: Completed store-based barrier for key:store_based_barrier_key:1 with 8 nodes.
+[2024-07-07 21:12:31,039][torch.distributed.distributed_c10d][INFO] - Added key: store_based_barrier_key:2 to store for rank: 0
+[2024-07-07 21:12:31,114][torch.distributed.distributed_c10d][INFO] - Rank 0: Completed store-based barrier for key:store_based_barrier_key:2 with 8 nodes.
+[2024-07-07 21:16:37,341][torch.distributed.distributed_c10d][INFO] - Added key: store_based_barrier_key:3 to store for rank: 0
+[2024-07-07 21:16:37,393][torch.distributed.distributed_c10d][INFO] - Rank 0: Completed store-based barrier for key:store_based_barrier_key:3 with 8 nodes.
+[2024-07-07 21:16:42,881][torch.distributed.distributed_c10d][INFO] - Added key: store_based_barrier_key:4 to store for rank: 0
+[2024-07-07 21:16:42,967][torch.distributed.distributed_c10d][INFO] - Rank 0: Completed store-based barrier for key:store_based_barrier_key:4 with 8 nodes.
+[2024-07-07 21:16:43,711][torch.distributed.distributed_c10d][INFO] - Added key: store_based_barrier_key:5 to store for rank: 0
+[2024-07-07 21:16:43,794][torch.distributed.distributed_c10d][INFO] - Rank 0: Completed store-based barrier for key:store_based_barrier_key:5 with 8 nodes.
+[2024-07-07 21:16:57,488][torch.distributed.distributed_c10d][INFO] - Added key: store_based_barrier_key:6 to store for rank: 0
+[2024-07-07 21:16:57,560][torch.distributed.distributed_c10d][INFO] - Rank 0: Completed store-based barrier for key:store_based_barrier_key:6 with 8 nodes.

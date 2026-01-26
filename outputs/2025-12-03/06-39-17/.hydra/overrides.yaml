@@ -1,0 +1,3 @@
+- experiment.name=OrienterNet_1203
+- data=boreas
+- training.finetune_from_checkpoint="/data/huikong/dongcan/experiment/OrienterNet_1202/checkpoint-epoch=32.ckpt"

@@ -1,0 +1,3 @@
+- experiment.name=OrienterNet_08194_caption
+- data=boreas
+- training.finetune_from_checkpoint="/home/yc57480/depth/OrienterNet/experiments/OrienterNet_0816__BLA/checkpoint-epoch=60.ckpt"

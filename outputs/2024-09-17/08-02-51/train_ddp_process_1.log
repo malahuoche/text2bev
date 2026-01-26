@@ -1,0 +1,6 @@
+[2024-09-17 08:02:59,250][torch.distributed.nn.jit.instantiator][INFO] - Created a temporary directory at /tmp/tmpyvssgjhm
+[2024-09-17 08:02:59,251][torch.distributed.nn.jit.instantiator][INFO] - Writing /tmp/tmpyvssgjhm/_remote_module_non_scriptable.py
+[2024-09-17 08:03:03,186][torch.distributed.distributed_c10d][INFO] - Added key: store_based_barrier_key:1 to store for rank: 1
+[2024-09-17 08:03:03,310][torch.distributed.distributed_c10d][INFO] - Rank 1: Completed store-based barrier for key:store_based_barrier_key:1 with 4 nodes.
+[2024-09-17 08:03:04,617][torch.distributed.distributed_c10d][INFO] - Added key: store_based_barrier_key:2 to store for rank: 1
+[2024-09-17 08:03:04,627][torch.distributed.distributed_c10d][INFO] - Rank 1: Completed store-based barrier for key:store_based_barrier_key:2 with 4 nodes.

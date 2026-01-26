@@ -1,0 +1,14 @@
+[2024-07-25 16:06:53,594][torch.distributed.nn.jit.instantiator][INFO] - Created a temporary directory at /tmp/tmpokxr4ase
+[2024-07-25 16:06:53,594][torch.distributed.nn.jit.instantiator][INFO] - Writing /tmp/tmpokxr4ase/_remote_module_non_scriptable.py
+[2024-07-25 16:07:01,183][torch.distributed.distributed_c10d][INFO] - Added key: store_based_barrier_key:1 to store for rank: 1
+[2024-07-25 16:07:11,193][torch.distributed.distributed_c10d][INFO] - Waiting in store based barrier to initialize process group for rank: 1, key: store_based_barrier_key:1 (world_size=16, worker_count=3, timeout=0:30:00)
+[2024-07-25 16:07:21,199][torch.distributed.distributed_c10d][INFO] - Waiting in store based barrier to initialize process group for rank: 1, key: store_based_barrier_key:1 (world_size=16, worker_count=3, timeout=0:30:00)
+[2024-07-25 16:07:31,201][torch.distributed.distributed_c10d][INFO] - Waiting in store based barrier to initialize process group for rank: 1, key: store_based_barrier_key:1 (world_size=16, worker_count=3, timeout=0:30:00)
+[2024-07-25 16:07:41,204][torch.distributed.distributed_c10d][INFO] - Waiting in store based barrier to initialize process group for rank: 1, key: store_based_barrier_key:1 (world_size=16, worker_count=3, timeout=0:30:00)
+[2024-07-25 16:07:51,206][torch.distributed.distributed_c10d][INFO] - Waiting in store based barrier to initialize process group for rank: 1, key: store_based_barrier_key:1 (world_size=16, worker_count=3, timeout=0:30:00)
+[2024-07-25 16:08:01,214][torch.distributed.distributed_c10d][INFO] - Waiting in store based barrier to initialize process group for rank: 1, key: store_based_barrier_key:1 (world_size=16, worker_count=3, timeout=0:30:00)
+[2024-07-25 16:08:11,223][torch.distributed.distributed_c10d][INFO] - Waiting in store based barrier to initialize process group for rank: 1, key: store_based_barrier_key:1 (world_size=16, worker_count=3, timeout=0:30:00)
+[2024-07-25 16:08:21,227][torch.distributed.distributed_c10d][INFO] - Waiting in store based barrier to initialize process group for rank: 1, key: store_based_barrier_key:1 (world_size=16, worker_count=3, timeout=0:30:00)
+[2024-07-25 16:08:31,237][torch.distributed.distributed_c10d][INFO] - Waiting in store based barrier to initialize process group for rank: 1, key: store_based_barrier_key:1 (world_size=16, worker_count=3, timeout=0:30:00)
+[2024-07-25 16:08:41,238][torch.distributed.distributed_c10d][INFO] - Waiting in store based barrier to initialize process group for rank: 1, key: store_based_barrier_key:1 (world_size=16, worker_count=3, timeout=0:30:00)
+[2024-07-25 16:08:51,248][torch.distributed.distributed_c10d][INFO] - Waiting in store based barrier to initialize process group for rank: 1, key: store_based_barrier_key:1 (world_size=16, worker_count=3, timeout=0:30:00)

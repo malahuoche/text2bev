@@ -1,0 +1,4 @@
+[2024-11-13 12:53:48,911][tensorboardX.summary][INFO] - Summary name val/yaw_recall_2° is illegal; using val/yaw_recall_2_ instead.
+[2024-11-13 12:53:48,912][tensorboardX.summary][INFO] - Summary name val/yaw_recall_5° is illegal; using val/yaw_recall_5_ instead.
+[2024-11-13 14:26:33,342][tensorboardX.summary][INFO] - Summary name val/yaw_recall_2° is illegal; using val/yaw_recall_2_ instead.
+[2024-11-13 14:26:33,343][tensorboardX.summary][INFO] - Summary name val/yaw_recall_5° is illegal; using val/yaw_recall_5_ instead.

@@ -1,0 +1,3 @@
+- experiment.name=OrienterNet_1127_caption
+- data=boreas
+- training.finetune_from_checkpoint="/data/huikong/dongcan/experiment/OrienterNet_q_1126/last.ckpt"

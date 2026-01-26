@@ -1,0 +1,2 @@
+[2024-07-25 17:05:58,180][torch.distributed.nn.jit.instantiator][INFO] - Created a temporary directory at /tmp/tmp79uc1b7t
+[2024-07-25 17:05:58,180][torch.distributed.nn.jit.instantiator][INFO] - Writing /tmp/tmp79uc1b7t/_remote_module_non_scriptable.py
